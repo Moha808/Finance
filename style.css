@@ -1,0 +1,41 @@
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f4f7f6;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  transition: background-color 1s ease; 
+}
+.tracker-container {
+  text-align: center;
+  background-color: #ffffff;
+  padding: 40px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  width: 300px;
+}
+h1 {
+  color: #333;
+  margin-bottom: 20px;
+  font-size: 24px;
+}
+#balance {
+  font-size: 48px;
+  font-weight: bold;
+  margin: 20px 0;
+  transition: color 0.5s ease;
+}
+.label {
+  color: #777;
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+#timer {
+  color: #999;
+  font-size: 12px;
+  margin-top: 20px;
+  font-style: italic;
+}
